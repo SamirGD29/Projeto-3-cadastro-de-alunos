@@ -11,7 +11,7 @@ class Program
 
         do
         {
-            Console.WriteLine("\n=== CADASTRO DE ALUNOS ===");
+            Console.WriteLine("\n===== CADASTRO DE ALUNOS =====");
             Console.WriteLine("1 - Cadastrar aluno");
             Console.WriteLine("2 - Listar alunos");
             Console.WriteLine("3 - Buscar aluno");
